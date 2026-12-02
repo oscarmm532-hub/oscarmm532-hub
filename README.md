@@ -34,5 +34,9 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 7. **[Hybrid Recommendation Engine](https://github.com/oscarmm532-hub/hybrid-recommendation-engine)** | **[Live Web App](https://oscar-recommender.streamlit.app/)** — Hybrid recommendation system blending Content-Based (TF-IDF + Cosine Similarity) and Collaborative Filtering with an interactive Streamlit app.
 <img width="911" height="373" alt="image" src="https://github.com/user-attachments/assets/e5c3b540-fb22-4387-ba64-a51ee3e9eb79" />
 
+8. **[Credit Card Fraud Detection](https://github.com/oscarmm532-hub/credit-card-fraud-detection)** — Imbalanced classification pipeline using cost-sensitive Random Forest, PR-AUC evaluation, and F1-optimal decision threshold tuning.
+<img width="517" height="210" alt="image" src="https://github.com/user-attachments/assets/8c2c98ea-28ab-4abd-823e-a993a84a70d6" />
+
+
    
    
