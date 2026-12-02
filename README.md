@@ -30,6 +30,9 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 
 <img width="925" height="395" alt="image" src="https://github.com/user-attachments/assets/83f13feb-e7ef-4886-8b14-a8c4abb43883" />
 
-   
+
+7. **[Hybrid Recommendation Engine](https://github.com/oscarmm532-hub/hybrid-recommendation-engine)** | **[Live Web App](https://oscar-recommender.streamlit.app/)** — Hybrid recommendation system blending Content-Based (TF-IDF + Cosine Similarity) and Collaborative Filtering with an interactive Streamlit app.
+<img width="911" height="373" alt="image" src="https://github.com/user-attachments/assets/e5c3b540-fb22-4387-ba64-a51ee3e9eb79" />
+
    
    
