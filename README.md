@@ -37,6 +37,10 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 8. **[Credit Card Fraud Detection](https://github.com/oscarmm532-hub/credit-card-fraud-detection)** — Imbalanced classification pipeline using cost-sensitive Random Forest, PR-AUC evaluation, and F1-optimal decision threshold tuning.
 <img width="517" height="210" alt="image" src="https://github.com/user-attachments/assets/8c2c98ea-28ab-4abd-823e-a993a84a70d6" />
 
+9. **[Statistical A/B Testing & Hypothesis Engine](https://github.com/oscarmm532-hub/ab-testing-hypothesis-engine)** | **[Live Web App](https://oscar-ab-testing.streamlit.app/)** — Inferential statistics toolkit built with Python, SciPy, and Streamlit for conversion lift, Welch's t-test, and sample size planning.
+<img width="908" height="369" alt="image" src="https://github.com/user-attachments/assets/5567c267-0dc3-4284-b7fd-835c591b1360" />
+
+
 
    
    
