@@ -40,6 +40,10 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 9. **[Statistical A/B Testing & Hypothesis Engine](https://github.com/oscarmm532-hub/ab-testing-hypothesis-engine)** | **[Live Web App](https://oscar-ab-testing.streamlit.app/)** — Inferential statistics toolkit built with Python, SciPy, and Streamlit for conversion lift, Welch's t-test, and sample size planning.
 <img width="908" height="369" alt="image" src="https://github.com/user-attachments/assets/5567c267-0dc3-4284-b7fd-835c591b1360" />
 
+10. **[Customer RFM Segmentation & Clustering](https://github.com/oscarmm532-hub/customer-rfm-segmentation-clustering)** | **[Live Web App](https://oscar-rfm-clustering.streamlit.app/)** — Unsupervised customer segmentation combining RFM feature engineering, K-Means clustering, Silhouette optimization, and PCA 2D visualization in Streamlit.
+<img width="926" height="404" alt="image" src="https://github.com/user-attachments/assets/72447709-8f5d-450a-b5dc-80433ec4aaa6" />
+
+
 
 
    
