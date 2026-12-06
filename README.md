@@ -46,6 +46,10 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 11. **[Bayesian A/B Testing & Multi-Armed Bandit Engine](https://github.com/oscarmm532-hub/bayesian-ab-testing-multi-armed-bandit)** | **[Live Web App](https://oscar-bayesian-bandit.streamlit.app/)** — Probabilistic Beta-Binomial inference (Expected Loss) and Thompson Sampling reinforcement learning simulator in Streamlit.
 <img width="914" height="373" alt="image" src="https://github.com/user-attachments/assets/13b87f97-a34f-4a33-aa39-04417b29860c" />
 
+12. **[Regulatory Credit Risk Scorecard (WoE & IV)](https://github.com/oscarmm532-hub/credit-risk-scorecard-woe-iv)** — Auditable banking credit scoring pipeline with Weight of Evidence, Information Value, PDO 300–850 scaling, and KS Statistic evaluation.
+<img width="521" height="161" alt="image" src="https://github.com/user-attachments/assets/4486ab06-0fb3-46d9-bd0d-3f4a1773cd01" />
+
+
 
 
 
