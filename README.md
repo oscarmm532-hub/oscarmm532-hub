@@ -49,6 +49,10 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 12. **[Regulatory Credit Risk Scorecard (WoE & IV)](https://github.com/oscarmm532-hub/credit-risk-scorecard-woe-iv)** — Auditable banking credit scoring pipeline with Weight of Evidence, Information Value, PDO 300–850 scaling, and KS Statistic evaluation.
 <img width="521" height="161" alt="image" src="https://github.com/user-attachments/assets/4486ab06-0fb3-46d9-bd0d-3f4a1773cd01" />
 
+13. **[Supply Chain Network Optimization (Linear Programming)](https://github.com/oscarmm532-hub/supply-chain-linear-optimization)** | **[Live Web App](https://oscar-supply-chain.streamlit.app/)** — Operations Research network optimizer built with SciPy (HiGHS LP solver) and Streamlit to minimize logistics costs under capacity constraints.
+<img width="923" height="386" alt="image" src="https://github.com/user-attachments/assets/4a9a30fe-6ed6-41db-b660-fbd1f178551f" />
+
+
 
 
 
