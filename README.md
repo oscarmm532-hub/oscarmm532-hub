@@ -43,6 +43,10 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 10. **[Customer RFM Segmentation & Clustering](https://github.com/oscarmm532-hub/customer-rfm-segmentation-clustering)** | **[Live Web App](https://oscar-rfm-clustering.streamlit.app/)** — Unsupervised customer segmentation combining RFM feature engineering, K-Means clustering, Silhouette optimization, and PCA 2D visualization in Streamlit.
 <img width="926" height="404" alt="image" src="https://github.com/user-attachments/assets/72447709-8f5d-450a-b5dc-80433ec4aaa6" />
 
+11. **[Bayesian A/B Testing & Multi-Armed Bandit Engine](https://github.com/oscarmm532-hub/bayesian-ab-testing-multi-armed-bandit)** | **[Live Web App](https://oscar-bayesian-bandit.streamlit.app/)** — Probabilistic Beta-Binomial inference (Expected Loss) and Thompson Sampling reinforcement learning simulator in Streamlit.
+<img width="914" height="373" alt="image" src="https://github.com/user-attachments/assets/13b87f97-a34f-4a33-aa39-04417b29860c" />
+
+
 
 
 
