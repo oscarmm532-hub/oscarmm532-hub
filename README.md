@@ -55,6 +55,10 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 14. **[Customer Lifetime Value & Survival Analysis](https://github.com/oscarmm532-hub/customer-lifetime-value-survival-analysis)** — Probabilistic retention and 24-month CLV modeling for right-censored cohorts using Kaplan-Meier curves, Greenwood CIs, and Log-Rank testing.
 <img width="523" height="159" alt="image" src="https://github.com/user-attachments/assets/fc2a4d12-63d3-48d5-93bd-8c6e147ad77b" />
 
+15. **[Causal Inference & Uplift Modeling Engine](https://github.com/oscarmm532-hub/causal-inference-uplift-modeling)** | **[Live Web App](https://oscar-causal-uplift.streamlit.app/)** — Causal ML platform estimating Conditional Average Treatment Effects (T-Learner CATE), Propensity Score IPW, and Uplift ROI curves in Streamlit.
+<img width="928" height="394" alt="image" src="https://github.com/user-attachments/assets/28fb4868-71c9-44bb-979e-8465c0c6c922" />
+
+
 
 
 
