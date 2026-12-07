@@ -52,6 +52,10 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 13. **[Supply Chain Network Optimization (Linear Programming)](https://github.com/oscarmm532-hub/supply-chain-linear-optimization)** | **[Live Web App](https://oscar-supply-chain.streamlit.app/)** — Operations Research network optimizer built with SciPy (HiGHS LP solver) and Streamlit to minimize logistics costs under capacity constraints.
 <img width="923" height="386" alt="image" src="https://github.com/user-attachments/assets/4a9a30fe-6ed6-41db-b660-fbd1f178551f" />
 
+14. **[Customer Lifetime Value & Survival Analysis](https://github.com/oscarmm532-hub/customer-lifetime-value-survival-analysis)** — Probabilistic retention and 24-month CLV modeling for right-censored cohorts using Kaplan-Meier curves, Greenwood CIs, and Log-Rank testing.
+<img width="523" height="159" alt="image" src="https://github.com/user-attachments/assets/fc2a4d12-63d3-48d5-93bd-8c6e147ad77b" />
+
+
 
 
 
