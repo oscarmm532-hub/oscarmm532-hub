@@ -58,6 +58,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 15. **[Causal Inference & Uplift Modeling Engine](https://github.com/oscarmm532-hub/causal-inference-uplift-modeling)** | **[Live Web App](https://oscar-causal-uplift.streamlit.app/)** — Causal ML platform estimating Conditional Average Treatment Effects (T-Learner CATE), Propensity Score IPW, and Uplift ROI curves in Streamlit.
 <img width="928" height="394" alt="image" src="https://github.com/user-attachments/assets/28fb4868-71c9-44bb-979e-8465c0c6c922" />
 
+16. **[Deep Tabular Neural Network & Exact SHAP](https://github.com/oscarmm532-hub/deep-learning-tabular-mlp-shap)** — Regularized Multi-Layer Perceptron (`64→32→16`) paired with exact cooperative game-theoretic Shapley feature attribution and calibration metrics.
+<img width="531" height="151" alt="image" src="https://github.com/user-attachments/assets/a6fb87f1-2688-4edb-a4d4-9efd81d9695d" />
 
 
 
