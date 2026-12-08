@@ -61,6 +61,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 16. **[Deep Tabular Neural Network & Exact SHAP](https://github.com/oscarmm532-hub/deep-learning-tabular-mlp-shap)** — Regularized Multi-Layer Perceptron (`64→32→16`) paired with exact cooperative game-theoretic Shapley feature attribution and calibration metrics.
 <img width="531" height="151" alt="image" src="https://github.com/user-attachments/assets/a6fb87f1-2688-4edb-a4d4-9efd81d9695d" />
 
+17. **[Financial Fraud Ring & Graph Network Analytics](https://github.com/oscarmm532-hub/fraud-ring-graph-network-analytics)** | **[Live Web App](https://oscar-fraud-graph.streamlit.app/)** — Topological AML fraud detection engine using NetworkX PageRank, betweenness centrality, cycle detection, and Streamlit.
+<img width="935" height="416" alt="image" src="https://github.com/user-attachments/assets/b3a75ef7-7628-4b6a-8a50-2e8f3fcd3ebe" />
 
 
 
