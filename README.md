@@ -64,6 +64,10 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 17. **[Financial Fraud Ring & Graph Network Analytics](https://github.com/oscarmm532-hub/fraud-ring-graph-network-analytics)** | **[Live Web App](https://oscar-fraud-graph.streamlit.app/)** — Topological AML fraud detection engine using NetworkX PageRank, betweenness centrality, cycle detection, and Streamlit.
 <img width="935" height="416" alt="image" src="https://github.com/user-attachments/assets/b3a75ef7-7628-4b6a-8a50-2e8f3fcd3ebe" />
 
+18. **[Econometric Dynamic Pricing & Elasticity Simulator](https://github.com/oscarmm532-hub/dynamic-pricing-elasticity-simulator)** | **[Live Web App](https://oscar-dynamic-pricing.streamlit.app/)** — Log-Log OLS elasticity estimation and non-linear profit-maximizing price optimizer built with Statsmodels, SciPy, and Streamlit.
+<img width="928" height="406" alt="image" src="https://github.com/user-attachments/assets/57b59a3a-ff75-4c2e-be1e-1649a7b94527" />
+
+
 
 
 
