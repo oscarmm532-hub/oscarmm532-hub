@@ -70,6 +70,10 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 19. **[Geospatial Hexagonal Demand & Hotspot Analytics](https://github.com/oscarmm532-hub/geospatial-h3-demand-hotspot-analytics)** — H3-style hexagonal spatial tessellation and Getis-Ord $G_i^*$ statistical hotspot clustering for urban mobility fleet dispatch.
 <img width="442" height="210" alt="image" src="https://github.com/user-attachments/assets/766fb943-b662-40e9-a6b2-b022f4c91838" />
 
+20. **[Quantitative Portfolio & Monte Carlo CVaR Optimizer](https://github.com/oscarmm532-hub/quantitative-portfolio-cvar-optimizer)** | **[Live Web App](https://oscar-quant-cvar.streamlit.app/)** — Markowitz Efficient Frontier optimization with Ledoit-Wolf covariance shrinkage and 10,000-path Monte Carlo VaR/CVaR stress testing in Streamlit.
+<img width="929" height="373" alt="image" src="https://github.com/user-attachments/assets/64b05a76-bea5-41ec-8fa5-da02a2bf80a7" />
+
+
 
 
 
