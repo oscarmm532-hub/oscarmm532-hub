@@ -25,6 +25,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 <img width="938" height="403" alt="image" src="https://github.com/user-attachments/assets/a13afcee-2626-4442-a279-83750bf9626c" />
 
 5. **[Industrial Sensor Anomaly Detection](https://github.com/oscarmm532-hub/industrial-sensor-anomaly-detection)** — Predictive maintenance and unsupervised anomaly detection system using Isolation Forest to identify equipment degradation from multi-sensor telemetry.
+<img width="421" height="271" alt="image" src="https://github.com/user-attachments/assets/d489b6e7-de6a-4c3a-8962-f441da66e929" />
+
 
 6. **[NLP Customer Review Analyzer](https://github.com/oscarmm532-hub/nlp-customer-review-analyzer)** | **[Live Web App](https://oscar-nlp-analyzer.streamlit.app/)** — Real-time NLP sentiment classification and keyword extraction pipeline built with TF-IDF, Logistic Regression, and Streamlit.
 
