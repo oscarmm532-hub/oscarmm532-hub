@@ -67,6 +67,9 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 18. **[Econometric Dynamic Pricing & Elasticity Simulator](https://github.com/oscarmm532-hub/dynamic-pricing-elasticity-simulator)** | **[Live Web App](https://oscar-dynamic-pricing.streamlit.app/)** — Log-Log OLS elasticity estimation and non-linear profit-maximizing price optimizer built with Statsmodels, SciPy, and Streamlit.
 <img width="928" height="406" alt="image" src="https://github.com/user-attachments/assets/57b59a3a-ff75-4c2e-be1e-1649a7b94527" />
 
+19. **[Geospatial Hexagonal Demand & Hotspot Analytics](https://github.com/oscarmm532-hub/geospatial-h3-demand-hotspot-analytics)** — H3-style hexagonal spatial tessellation and Getis-Ord $G_i^*$ statistical hotspot clustering for urban mobility fleet dispatch.
+<img width="442" height="210" alt="image" src="https://github.com/user-attachments/assets/766fb943-b662-40e9-a6b2-b022f4c91838" />
+
 
 
 
