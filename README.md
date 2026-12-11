@@ -75,6 +75,9 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 20. **[Quantitative Portfolio & Monte Carlo CVaR Optimizer](https://github.com/oscarmm532-hub/quantitative-portfolio-cvar-optimizer)** | **[Live Web App](https://oscar-quant-cvar.streamlit.app/)** — Markowitz Efficient Frontier optimization with Ledoit-Wolf covariance shrinkage and 10,000-path Monte Carlo VaR/CVaR stress testing in Streamlit.
 <img width="929" height="373" alt="image" src="https://github.com/user-attachments/assets/64b05a76-bea5-41ec-8fa5-da02a2bf80a7" />
 
+21. **[Automated Smart Contract Vulnerability Auditor](https://github.com/oscarmm532-hub/smart-contract-vulnerability-auditor)** | **[Live Web App](https://oscar-smart-contract-auditor.streamlit.app/)** — Static Solidity SWC vulnerability scanner and calibrated Random Forest exploit risk scorer built with Python, Scikit-Learn, and Streamlit.
+<img width="932" height="420" alt="image" src="https://github.com/user-attachments/assets/79d2ad0f-f53a-4eb1-bb65-920be40ae9af" />
+
 
 
 
