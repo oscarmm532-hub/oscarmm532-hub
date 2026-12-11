@@ -78,6 +78,10 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 21. **[Automated Smart Contract Vulnerability Auditor](https://github.com/oscarmm532-hub/smart-contract-vulnerability-auditor)** | **[Live Web App](https://oscar-smart-contract-auditor.streamlit.app/)** — Static Solidity SWC vulnerability scanner and calibrated Random Forest exploit risk scorer built with Python, Scikit-Learn, and Streamlit.
 <img width="932" height="420" alt="image" src="https://github.com/user-attachments/assets/79d2ad0f-f53a-4eb1-bb65-920be40ae9af" />
 
+22. **[DeFi AMM & Impermanent Loss Simulator](https://github.com/oscarmm532-hub/defi-amm-impermanent-loss-simulator)** | **[Live Web App](https://oscar-defi-amm.streamlit.app/)** — Quantitative Uniswap v2/v3 concentrated liquidity and Impermanent Loss vs. swap fee simulator built with Python, NumPy, and Streamlit.
+<img width="937" height="406" alt="image" src="https://github.com/user-attachments/assets/8e417d40-8d17-4cc9-9758-ae27a4e9b8d2" />
+
+
 
 
 
