@@ -87,7 +87,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 24. **[Crypto Order Book Microstructure Engine](https://github.com/oscarmm532-hub/crypto-orderbook-microstructure-engine)** | **[Live Web App](https://oscar-crypto-orderbook.streamlit.app/)** — Level-2 Limit Order Book analytics, Order Book Imbalance (OBI), slippage sweep simulator, and Gradient Boosting next-tick direction predictor in Streamlit.
 <img width="930" height="385" alt="image" src="https://github.com/user-attachments/assets/ec934af1-b9c7-438e-b00b-fee50623b269" />
 
-
+25. **[Proof-of-Stake & BFT Consensus Simulator](https://github.com/oscarmm532-hub/blockchain-consensus-byzantine-simulator)** — Distributed systems simulation modeling BFT 2/3 supermajority finality, network latency partitions, and validator slashing economics.
+<img width="530" height="208" alt="image" src="https://github.com/user-attachments/assets/cdcc5c49-8fcc-4cc8-b9d8-c0217a1e80dd" />
 
 
 
