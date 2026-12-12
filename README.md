@@ -84,7 +84,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 23. **[On-Chain EVM Wallet Behavioral Analytics & Clustering](https://github.com/oscarmm532-hub/onchain-whale-wallet-clustering)** — Unsupervised K-Means and PCA wallet segmentation classifying MEV bots, institutional whales, and DeFi yield farmers from EVM telemetry.
 <img width="530" height="208" alt="image" src="https://github.com/user-attachments/assets/1f99481d-e86d-4cbd-89ab-9601bc6f3b4c" />
 
-
+24. **[Crypto Order Book Microstructure Engine](https://github.com/oscarmm532-hub/crypto-orderbook-microstructure-engine)** | **[Live Web App](https://oscar-crypto-orderbook.streamlit.app/)** — Level-2 Limit Order Book analytics, Order Book Imbalance (OBI), slippage sweep simulator, and Gradient Boosting next-tick direction predictor in Streamlit.
+<img width="930" height="385" alt="image" src="https://github.com/user-attachments/assets/ec934af1-b9c7-438e-b00b-fee50623b269" />
 
 
 
