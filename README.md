@@ -81,6 +81,10 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 22. **[DeFi AMM & Impermanent Loss Simulator](https://github.com/oscarmm532-hub/defi-amm-impermanent-loss-simulator)** | **[Live Web App](https://oscar-defi-amm.streamlit.app/)** — Quantitative Uniswap v2/v3 concentrated liquidity and Impermanent Loss vs. swap fee simulator built with Python, NumPy, and Streamlit.
 <img width="937" height="406" alt="image" src="https://github.com/user-attachments/assets/8e417d40-8d17-4cc9-9758-ae27a4e9b8d2" />
 
+23. **[On-Chain EVM Wallet Behavioral Analytics & Clustering](https://github.com/oscarmm532-hub/onchain-whale-wallet-clustering)** — Unsupervised K-Means and PCA wallet segmentation classifying MEV bots, institutional whales, and DeFi yield farmers from EVM telemetry.
+<img width="530" height="208" alt="image" src="https://github.com/user-attachments/assets/1f99481d-e86d-4cbd-89ab-9601bc6f3b4c" />
+
+
 
 
 
