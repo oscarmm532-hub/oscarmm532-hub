@@ -99,6 +99,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 28. **[LLM Security Guardrails & Prompt Injection Firewall](https://github.com/oscarmm532-hub/llm-guardrails-prompt-injection-firewall)** | **[Live Web App](https://oscar-llm-guardrails.streamlit.app/)** — Real-time AI security firewall combining calibrated prompt-injection detection, jailbreak signatures, and automated PII redaction in Streamlit.
 <img width="935" height="412" alt="image" src="https://github.com/user-attachments/assets/a44f5264-dd72-4e7a-a37c-9cd765cfcf2f" />
 
+29. **[Automated LLM & RAG Evaluation Benchmark Suite](https://github.com/oscarmm532-hub/llm-rag-evaluation-benchmark-suite)** — RAGAS-style evaluation harness measuring Faithfulness, Context Precision, Answer Relevance, and latency-cost Pareto frontiers.
+<img width="434" height="167" alt="image" src="https://github.com/user-attachments/assets/89c7fdc8-e718-4390-9e71-d5c3ef921b7b" />
 
 
 
