@@ -90,6 +90,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 25. **[Proof-of-Stake & BFT Consensus Simulator](https://github.com/oscarmm532-hub/blockchain-consensus-byzantine-simulator)** — Distributed systems simulation modeling BFT 2/3 supermajority finality, network latency partitions, and validator slashing economics.
 <img width="530" height="208" alt="image" src="https://github.com/user-attachments/assets/cdcc5c49-8fcc-4cc8-b9d8-c0217a1e80dd" />
 
+26. **[Hybrid Vector Semantic Search & RAG Engine](https://github.com/oscarmm532-hub/rag-vector-semantic-search-engine)** | **[Live Web App](https://oscar-rag-search.streamlit.app/)** — Hybrid TF-IDF + TruncatedSVD latent vector search and citation-grounded RAG engine built with Python, Scikit-Learn, and Streamlit.
+<img width="929" height="404" alt="image" src="https://github.com/user-attachments/assets/015c3503-1d2a-4eea-a6bc-e71132450de0" />
 
 
 
