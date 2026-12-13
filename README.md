@@ -93,6 +93,10 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 26. **[Hybrid Vector Semantic Search & RAG Engine](https://github.com/oscarmm532-hub/rag-vector-semantic-search-engine)** | **[Live Web App](https://oscar-rag-search.streamlit.app/)** — Hybrid TF-IDF + TruncatedSVD latent vector search and citation-grounded RAG engine built with Python, Scikit-Learn, and Streamlit.
 <img width="929" height="404" alt="image" src="https://github.com/user-attachments/assets/015c3503-1d2a-4eea-a6bc-e71132450de0" />
 
+27. **[Production MLOps Data & Concept Drift Pipeline](https://github.com/oscarmm532-hub/mlops-model-drift-monitoring-pipeline)** — Automated MLOps observability engine tracking feature PSI, Kolmogorov-Smirnov tests, Brier calibration decay, and retraining triggers.
+<img width="570" height="221" alt="image" src="https://github.com/user-attachments/assets/57ac977a-4377-491a-a342-328a746fe897" />
+
+
 
 
 
