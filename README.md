@@ -96,6 +96,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 27. **[Production MLOps Data & Concept Drift Pipeline](https://github.com/oscarmm532-hub/mlops-model-drift-monitoring-pipeline)** — Automated MLOps observability engine tracking feature PSI, Kolmogorov-Smirnov tests, Brier calibration decay, and retraining triggers.
 <img width="570" height="221" alt="image" src="https://github.com/user-attachments/assets/57ac977a-4377-491a-a342-328a746fe897" />
 
+28. **[LLM Security Guardrails & Prompt Injection Firewall](https://github.com/oscarmm532-hub/llm-guardrails-prompt-injection-firewall)** | **[Live Web App](https://oscar-llm-guardrails.streamlit.app/)** — Real-time AI security firewall combining calibrated prompt-injection detection, jailbreak signatures, and automated PII redaction in Streamlit.
+<img width="935" height="412" alt="image" src="https://github.com/user-attachments/assets/a44f5264-dd72-4e7a-a37c-9cd765cfcf2f" />
 
 
 
