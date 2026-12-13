@@ -102,6 +102,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 29. **[Automated LLM & RAG Evaluation Benchmark Suite](https://github.com/oscarmm532-hub/llm-rag-evaluation-benchmark-suite)** — RAGAS-style evaluation harness measuring Faithfulness, Context Precision, Answer Relevance, and latency-cost Pareto frontiers.
 <img width="434" height="167" alt="image" src="https://github.com/user-attachments/assets/89c7fdc8-e718-4390-9e71-d5c3ef921b7b" />
 
+30. **[Autonomous Multi-Agent Orchestrator & Semantic Router](https://github.com/oscarmm532-hub/autonomous-ai-agent-orchestrator-router)** | **[Live Web App](https://oscar-agent-orchestrator.streamlit.app/)** — Multi-agent AI Engineering gateway with calibrated semantic intent routing, deterministic domain tools, and step-by-step execution traces.
+<img width="938" height="391" alt="image" src="https://github.com/user-attachments/assets/7561aa7f-dbff-428e-adbd-519f948cb454" />
 
 
 
