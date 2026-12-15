@@ -117,5 +117,7 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 34. **[Spectral Graph & Personalized PageRank AML Fraud Ring Detector](https://github.com/oscarmm532-hub/spectral-graph-aml-fraud-ring-detector)** — Modular graph forensics engine combining normalized Laplacian spectral clustering, Personalized PageRank, and cycle detection to uncover money laundering rings.
 <img width="520" height="208" alt="image" src="https://github.com/user-attachments/assets/02b81b6b-bb32-490f-8e78-0155e569cad9" />
 
-   
+35. **[Heston Stochastic Volatility Surface Calibrator & 3D Greeks Engine](https://github.com/oscarmm532-hub/heston-stochastic-vol-surface-calibrator)** | **[Live Web App](https://oscar-heston-vol-surface.streamlit.app/)** — Quantitative derivatives calibration engine featuring Little Heston Trap pricing, 3D implied volatility surfaces, Vanna/Volga cross-Greeks, and Feller boundary diagnostics in Streamlit.
+<img width="923" height="427" alt="image" src="https://github.com/user-attachments/assets/22784d2c-1829-4015-97c8-95f9083b1fa3" />
+
    
