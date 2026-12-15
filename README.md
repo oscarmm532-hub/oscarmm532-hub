@@ -105,6 +105,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 30. **[Autonomous Multi-Agent Orchestrator & Semantic Router](https://github.com/oscarmm532-hub/autonomous-ai-agent-orchestrator-router)** | **[Live Web App](https://oscar-agent-orchestrator.streamlit.app/)** — Multi-agent AI Engineering gateway with calibrated semantic intent routing, deterministic domain tools, and step-by-step execution traces.
 <img width="938" height="391" alt="image" src="https://github.com/user-attachments/assets/7561aa7f-dbff-428e-adbd-519f948cb454" />
 
+31. **[Distributed Raft Consensus & Linearizable KV Store](https://github.com/oscarmm532-hub/distributed-raft-consensus-kv-store)** | **[Live Web App](https://oscar-raft-consensus.streamlit.app/)** — Modular distributed Raft consensus engine featuring leader election, quorum log replication, and network partition fault injection in Streamlit.
+<img width="932" height="413" alt="image" src="https://github.com/user-attachments/assets/93eeab96-a74a-4bf6-a477-90a81a9c00aa" />
 
 
 
