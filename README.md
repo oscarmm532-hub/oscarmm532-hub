@@ -111,6 +111,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 32. **[DeepLOB Order-Flow Microstructure Alpha Engine](https://github.com/oscarmm532-hub/deep-lob-orderflow-alpha-engine)** — Modular 10-level Limit Order Book (LOB) tensor extractor (OFI, Stoikov Microprice) and neural alpha backtester with transaction-cost modeling.
 <img width="527" height="205" alt="image" src="https://github.com/user-attachments/assets/cef3cb34-a948-4cd3-a3b4-8546cec9a14d" />
 
+33. **[Lakehouse CDC Streaming & SCD Type 2 Time-Travel Engine](https://github.com/oscarmm532-hub/lakehouse-cdc-scd2-streaming-engine)** | **[Live Web App](https://oscar-lakehouse-cdc.streamlit.app/)** — Modular Data Engineering Lakehouse engine featuring out-of-order CDC watermarking, SHA-256 deduplication, and point-in-time Time-Travel queries in Streamlit.
+<img width="929" height="407" alt="image" src="https://github.com/user-attachments/assets/b75df309-091c-49a2-a9fb-53c390eba21d" />
 
 
    
