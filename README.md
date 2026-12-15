@@ -108,6 +108,9 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 31. **[Distributed Raft Consensus & Linearizable KV Store](https://github.com/oscarmm532-hub/distributed-raft-consensus-kv-store)** | **[Live Web App](https://oscar-raft-consensus.streamlit.app/)** — Modular distributed Raft consensus engine featuring leader election, quorum log replication, and network partition fault injection in Streamlit.
 <img width="932" height="413" alt="image" src="https://github.com/user-attachments/assets/93eeab96-a74a-4bf6-a477-90a81a9c00aa" />
 
+32. **[DeepLOB Order-Flow Microstructure Alpha Engine](https://github.com/oscarmm532-hub/deep-lob-orderflow-alpha-engine)** — Modular 10-level Limit Order Book (LOB) tensor extractor (OFI, Stoikov Microprice) and neural alpha backtester with transaction-cost modeling.
+<img width="527" height="205" alt="image" src="https://github.com/user-attachments/assets/cef3cb34-a948-4cd3-a3b4-8546cec9a14d" />
+
 
 
    
