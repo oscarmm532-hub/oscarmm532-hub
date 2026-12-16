@@ -132,5 +132,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 39. **[Distribution-Free Conformal Prediction & Adaptive Risk Intervals (CQR)](https://github.com/oscarmm532-hub/conformal-prediction-risk-intervals)** | **[Live Web App](https://oscar-conformal-risk.streamlit.app/)** — Distribution-free uncertainty quantification platform using Conformalized Quantile Regression (CQR) and Split Conformal calibration to deliver finite-sample coverage guarantees and Winkler interval scoring in Streamlit.
 <img width="935" height="370" alt="image" src="https://github.com/user-attachments/assets/654ede21-0607-49ea-8230-6ba78be33c92" />
 
+40. **[Differentially Private Federated Learning (DP-FedAvg) & RDP Accountant](https://github.com/oscarmm532-hub/differential-privacy-federated-learning)** | **[Live Web App](https://oscar-dp-federated-learning.streamlit.app/)** — Privacy-preserving distributed ML engine featuring Non-IID institutional silos, L2 gradient clipping, calibrated Gaussian noise, and Rényi Differential Privacy budget tracking in Streamlit.
+<img width="932" height="362" alt="image" src="https://github.com/user-attachments/assets/53d2ac41-c7b8-4606-a25f-661e328397f4" />
+
 
 
