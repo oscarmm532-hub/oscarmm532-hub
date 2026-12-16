@@ -123,3 +123,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 36. **[256-Bit Sparse Merkle Tree & Layer-2 ZK-Rollup Batch Prover](https://github.com/oscarmm532-hub/sparse-merkle-zk-rollup-batch-prover)** — Modular 256-bit Sparse Merkle Tree cryptographic state engine and Layer-2 ZK-Rollup batch prover featuring inclusion/non-inclusion proofs and L1 gas compression benchmarks.
 <img width="526" height="201" alt="image" src="https://github.com/user-attachments/assets/0930f808-19e4-42d7-a2a8-73e8a3764323" />
 
+37. **[Double/Debiased ML Causal Elasticity & Personalized Pricing Engine](https://github.com/oscarmm532-hub/double-ml-causal-pricing-optimizer)** | **[Live Web App](https://oscar-double-ml-pricing.streamlit.app/)** — Econometric causal inference platform using K-Fold cross-fitted Double ML and R-Learner CATE estimation to strip endogeneity bias and optimize personalized margins in Streamlit.
+<img width="928" height="356" alt="image" src="https://github.com/user-attachments/assets/ee3d696e-037e-44bf-a7fa-975142ae317d" />
+
