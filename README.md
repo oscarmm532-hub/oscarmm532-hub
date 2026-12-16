@@ -126,3 +126,7 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 37. **[Double/Debiased ML Causal Elasticity & Personalized Pricing Engine](https://github.com/oscarmm532-hub/double-ml-causal-pricing-optimizer)** | **[Live Web App](https://oscar-double-ml-pricing.streamlit.app/)** — Econometric causal inference platform using K-Fold cross-fitted Double ML and R-Learner CATE estimation to strip endogeneity bias and optimize personalized margins in Streamlit.
 <img width="928" height="356" alt="image" src="https://github.com/user-attachments/assets/ee3d696e-037e-44bf-a7fa-975142ae317d" />
 
+38. **[Practical Byzantine Fault Tolerance (PBFT) Consensus Simulator](https://github.com/oscarmm532-hub/byzantine-pbft-consensus-simulator)** — Modular distributed consensus simulator featuring HMAC-SHA256 message authentication, view-change leader rotation, equivocation defense, and $N \ge 3f + 1$ fault benchmarks.
+<img width="529" height="205" alt="image" src="https://github.com/user-attachments/assets/79391fc6-3e54-4111-b2f0-a704d8cb319a" />
+
+
