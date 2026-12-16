@@ -120,4 +120,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 35. **[Heston Stochastic Volatility Surface Calibrator & 3D Greeks Engine](https://github.com/oscarmm532-hub/heston-stochastic-vol-surface-calibrator)** | **[Live Web App](https://oscar-heston-vol-surface.streamlit.app/)** — Quantitative derivatives calibration engine featuring Little Heston Trap pricing, 3D implied volatility surfaces, Vanna/Volga cross-Greeks, and Feller boundary diagnostics in Streamlit.
 <img width="923" height="427" alt="image" src="https://github.com/user-attachments/assets/22784d2c-1829-4015-97c8-95f9083b1fa3" />
 
-   
+36. **[256-Bit Sparse Merkle Tree & Layer-2 ZK-Rollup Batch Prover](https://github.com/oscarmm532-hub/sparse-merkle-zk-rollup-batch-prover)** — Modular 256-bit Sparse Merkle Tree cryptographic state engine and Layer-2 ZK-Rollup batch prover featuring inclusion/non-inclusion proofs and L1 gas compression benchmarks.
+<img width="526" height="201" alt="image" src="https://github.com/user-attachments/assets/0930f808-19e4-42d7-a2a8-73e8a3764323" />
+
