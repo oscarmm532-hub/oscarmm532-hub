@@ -129,4 +129,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 38. **[Practical Byzantine Fault Tolerance (PBFT) Consensus Simulator](https://github.com/oscarmm532-hub/byzantine-pbft-consensus-simulator)** — Modular distributed consensus simulator featuring HMAC-SHA256 message authentication, view-change leader rotation, equivocation defense, and $N \ge 3f + 1$ fault benchmarks.
 <img width="529" height="205" alt="image" src="https://github.com/user-attachments/assets/79391fc6-3e54-4111-b2f0-a704d8cb319a" />
 
+39. **[Distribution-Free Conformal Prediction & Adaptive Risk Intervals (CQR)](https://github.com/oscarmm532-hub/conformal-prediction-risk-intervals)** | **[Live Web App](https://oscar-conformal-risk.streamlit.app/)** — Distribution-free uncertainty quantification platform using Conformalized Quantile Regression (CQR) and Split Conformal calibration to deliver finite-sample coverage guarantees and Winkler interval scoring in Streamlit.
+<img width="935" height="370" alt="image" src="https://github.com/user-attachments/assets/654ede21-0607-49ea-8230-6ba78be33c92" />
+
+
 
