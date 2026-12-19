@@ -138,5 +138,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 41. **[Extended Kalman Filter (EKF) Multi-Sensor Fusion Tracker](https://github.com/oscarmm532-hub/kalman-filter-sensor-fusion-tracker)** | **[Live Web App](https://oscar-ekf-sensor-fusion.streamlit.app/)** — Real-time GPS/IMU sensor fusion engine with analytical Jacobians, online gyro-bias estimation, Mahalanobis outlier gating, and 95% covariance ellipses in Streamlit.
 <img width="932" height="385" alt="image" src="https://github.com/user-attachments/assets/5a59e62c-184f-482b-b027-78f28c885d7e" />
 
-
+42. **[Paillier Additive Homomorphic Encryption Analytics Engine](https://github.com/oscarmm532-hub/homomorphic-encryption-paillier-analytics)** — From-scratch Paillier cryptosystem in Python supporting encrypted linear credit scoring, homomorphic aggregation, and key-size latency/expansion benchmarks.
+<img width="530" height="200" alt="image" src="https://github.com/user-attachments/assets/6eadfd3a-aa7e-4c23-aeb8-3ad547758cc0" />
 
