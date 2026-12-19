@@ -135,5 +135,8 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 40. **[Differentially Private Federated Learning (DP-FedAvg) & RDP Accountant](https://github.com/oscarmm532-hub/differential-privacy-federated-learning)** | **[Live Web App](https://oscar-dp-federated-learning.streamlit.app/)** — Privacy-preserving distributed ML engine featuring Non-IID institutional silos, L2 gradient clipping, calibrated Gaussian noise, and Rényi Differential Privacy budget tracking in Streamlit.
 <img width="932" height="362" alt="image" src="https://github.com/user-attachments/assets/53d2ac41-c7b8-4606-a25f-661e328397f4" />
 
+41. **[Extended Kalman Filter (EKF) Multi-Sensor Fusion Tracker](https://github.com/oscarmm532-hub/kalman-filter-sensor-fusion-tracker)** | **[Live Web App](https://oscar-ekf-sensor-fusion.streamlit.app/)** — Real-time GPS/IMU sensor fusion engine with analytical Jacobians, online gyro-bias estimation, Mahalanobis outlier gating, and 95% covariance ellipses in Streamlit.
+<img width="932" height="385" alt="image" src="https://github.com/user-attachments/assets/5a59e62c-184f-482b-b027-78f28c885d7e" />
+
 
 
