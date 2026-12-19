@@ -141,3 +141,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 42. **[Paillier Additive Homomorphic Encryption Analytics Engine](https://github.com/oscarmm532-hub/homomorphic-encryption-paillier-analytics)** — From-scratch Paillier cryptosystem in Python supporting encrypted linear credit scoring, homomorphic aggregation, and key-size latency/expansion benchmarks.
 <img width="530" height="200" alt="image" src="https://github.com/user-attachments/assets/6eadfd3a-aa7e-4c23-aeb8-3ad547758cc0" />
 
+43. **[NSGA-II Multi-Objective Portfolio Optimizer](https://github.com/oscarmm532-hub/multi-objective-nsga2-portfolio-optimizer)** | **[Live Web App](https://oscar-nsga2-portfolio.streamlit.app/)** — From-scratch NSGA-II evolutionary optimizer mapping the 3-objective Pareto frontier across expected return, 95% CVaR tail risk, and HHI diversification in Streamlit.
+<img width="934" height="389" alt="image" src="https://github.com/user-attachments/assets/a4fe51b5-5a5a-4907-9d34-322d5f7ecee0" />
+
