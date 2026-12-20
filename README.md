@@ -150,3 +150,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 45. **[Survival Analysis & Right-Censored Churn Modeling (Cox PH & Weibull AFT)](https://github.com/oscarmm532-hub/survival-analysis-cox-weibull-churn)** | **[Live Web App](https://oscar-survival-churn.streamlit.app/)** — Time-to-event churn engine featuring Kaplan-Meier curves, Weibull AFT censored MLE, Cox Proportional Hazards, and Harrell's C-index in Streamlit.
 <img width="920" height="388" alt="image" src="https://github.com/user-attachments/assets/d4b0b4a9-7f02-429c-9282-a90f4a5da8ca" />
 
+46. **[HNSW Vector Index & Approximate Nearest Neighbors Benchmark](https://github.com/oscarmm532-hub/hnsw-vector-index-ann-benchmark)** — From-scratch Hierarchical Navigable Small World (HNSW) vector index benchmarking Recall@10, latency, QPS, and layer connectivity against brute-force scan.
+<img width="441" height="158" alt="image" src="https://github.com/user-attachments/assets/080c7d6a-8360-421b-9580-ff12c839adf1" />
+
