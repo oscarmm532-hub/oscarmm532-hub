@@ -162,6 +162,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 49. **[Bayesian Optimization & Gaussian Process Surrogate Lab](https://github.com/oscarmm532-hub/bayesian-optimization-gaussian-process-lab)** | **[Live Web App](https://oscar-bo-gp-lab.streamlit.app/)** — From-scratch Cholesky Gaussian Process surrogate (RBF / Matérn 5/2) comparing EI, UCB, and PI acquisition functions against Random Search in Streamlit.
 <img width="805" height="426" alt="image" src="https://github.com/user-attachments/assets/18d23ada-51aa-40ba-9115-69433b0da599" />
 
-50. **[NOTEARS Differentiable Causal Discovery Lab](https://github.com/oscarmm532-hub/causal-discovery-notears-dag-lab)** | **[Live Web App](TU_ENLACE_DE_STREAMLIT)** — From-scratch NOTEARS causal DAG discovery using matrix-exponential acyclicity constraints, Augmented Lagrangian (L-BFGS-B), and SHD/F1 evaluation in Streamlit.
+50. **[NOTEARS Differentiable Causal Discovery Lab](https://github.com/oscarmm532-hub/causal-discovery-notears-dag-lab)** | **[Live Web App](https://oscar-notears-dag-lab.streamlit.app/)** — From-scratch NOTEARS causal DAG discovery using matrix-exponential acyclicity constraints, Augmented Lagrangian (L-BFGS-B), and SHD/F1 evaluation in Streamlit.
 <img width="932" height="408" alt="image" src="https://github.com/user-attachments/assets/7eff9055-bc24-4fbf-aca8-655713269414" />
 
