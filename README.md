@@ -153,3 +153,5 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 46. **[HNSW Vector Index & Approximate Nearest Neighbors Benchmark](https://github.com/oscarmm532-hub/hnsw-vector-index-ann-benchmark)** — From-scratch Hierarchical Navigable Small World (HNSW) vector index benchmarking Recall@10, latency, QPS, and layer connectivity against brute-force scan.
 <img width="441" height="158" alt="image" src="https://github.com/user-attachments/assets/080c7d6a-8360-421b-9580-ff12c839adf1" />
 
+47. **[Model Predictive Control (MPC) Microgrid Energy Dispatch](https://github.com/oscarmm532-hub/optimal-control-mpc-energy-dispatch)** | **[Live Web App](https://oscar-mpc-dispatch.streamlit.app/)** — Receding-horizon SLSQP optimizer for solar microgrid battery dispatch, peak shaving, and dynamic Time-of-Use tariff arbitrage in Streamlit.
+<img width="935" height="335" alt="image" src="https://github.com/user-attachments/assets/11dc5a02-3d6d-45dc-82af-b96869a4e63f" />
