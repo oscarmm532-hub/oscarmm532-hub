@@ -146,3 +146,7 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 
 44. **[LLM KV Cache & PagedAttention Memory Allocator Simulator](https://github.com/oscarmm532-hub/kv-cache-paged-attention-simulator)** — Virtual GPU memory simulator comparing static contiguous KV cache allocation against PagedAttention block tables, Copy-on-Write prefix sharing, and fragmentation waste benchmarks.
 <img width="530" height="166" alt="image" src="https://github.com/user-attachments/assets/7930bf6d-5b3f-478c-8937-bdf21716d6fa" />
+
+45. **[Survival Analysis & Right-Censored Churn Modeling (Cox PH & Weibull AFT)](https://github.com/oscarmm532-hub/survival-analysis-cox-weibull-churn)** | **[Live Web App](https://oscar-survival-churn.streamlit.app/)** — Time-to-event churn engine featuring Kaplan-Meier curves, Weibull AFT censored MLE, Cox Proportional Hazards, and Harrell's C-index in Streamlit.
+<img width="920" height="388" alt="image" src="https://github.com/user-attachments/assets/d4b0b4a9-7f02-429c-9282-a90f4a5da8ca" />
+
