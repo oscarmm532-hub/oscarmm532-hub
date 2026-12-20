@@ -158,3 +158,7 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 
 48. **[Hamiltonian Monte Carlo (HMC) vs. RWMH Benchmark](https://github.com/oscarmm532-hub/hamiltonian-monte-carlo-bayesian-bench)** — From-scratch HMC sampler with Leapfrog symplectic integration benchmarked against Random-Walk Metropolis-Hastings on curved posteriors via ESS, autocorrelation, and Gelman-Rubin R-hat.
 <img width="524" height="160" alt="image" src="https://github.com/user-attachments/assets/3fcb70ba-a241-47bc-af77-a7234518bdc4" />
+
+49. **[Bayesian Optimization & Gaussian Process Surrogate Lab](https://github.com/oscarmm532-hub/bayesian-optimization-gaussian-process-lab)** | **[Live Web App](TU_ENLACE_DE_STREAMLIT)** — From-scratch Cholesky Gaussian Process surrogate (RBF / Matérn 5/2) comparing EI, UCB, and PI acquisition functions against Random Search in Streamlit.
+<img width="805" height="426" alt="image" src="https://github.com/user-attachments/assets/18d23ada-51aa-40ba-9115-69433b0da599" />
+
