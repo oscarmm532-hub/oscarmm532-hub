@@ -144,3 +144,5 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 43. **[NSGA-II Multi-Objective Portfolio Optimizer](https://github.com/oscarmm532-hub/multi-objective-nsga2-portfolio-optimizer)** | **[Live Web App](https://oscar-nsga2-portfolio.streamlit.app/)** — From-scratch NSGA-II evolutionary optimizer mapping the 3-objective Pareto frontier across expected return, 95% CVaR tail risk, and HHI diversification in Streamlit.
 <img width="934" height="389" alt="image" src="https://github.com/user-attachments/assets/a4fe51b5-5a5a-4907-9d34-322d5f7ecee0" />
 
+44. **[LLM KV Cache & PagedAttention Memory Allocator Simulator](https://github.com/oscarmm532-hub/kv-cache-paged-attention-simulator)** — Virtual GPU memory simulator comparing static contiguous KV cache allocation against PagedAttention block tables, Copy-on-Write prefix sharing, and fragmentation waste benchmarks.
+<img width="530" height="166" alt="image" src="https://github.com/user-attachments/assets/7930bf6d-5b3f-478c-8937-bdf21716d6fa" />
