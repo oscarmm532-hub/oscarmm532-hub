@@ -155,3 +155,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 
 47. **[Model Predictive Control (MPC) Microgrid Energy Dispatch](https://github.com/oscarmm532-hub/optimal-control-mpc-energy-dispatch)** | **[Live Web App](https://oscar-mpc-dispatch.streamlit.app/)** — Receding-horizon SLSQP optimizer for solar microgrid battery dispatch, peak shaving, and dynamic Time-of-Use tariff arbitrage in Streamlit.
 <img width="935" height="335" alt="image" src="https://github.com/user-attachments/assets/11dc5a02-3d6d-45dc-82af-b96869a4e63f" />
+
+48. **[Hamiltonian Monte Carlo (HMC) vs. RWMH Benchmark](https://github.com/oscarmm532-hub/hamiltonian-monte-carlo-bayesian-bench)** — From-scratch HMC sampler with Leapfrog symplectic integration benchmarked against Random-Walk Metropolis-Hastings on curved posteriors via ESS, autocorrelation, and Gelman-Rubin R-hat.
+<img width="524" height="160" alt="image" src="https://github.com/user-attachments/assets/3fcb70ba-a241-47bc-af77-a7234518bdc4" />
