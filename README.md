@@ -177,3 +177,7 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 54. **[Variational Inference (CAVI / ELBO) vs. Gibbs MCMC](https://github.com/oscarmm532-hub/variational-inference-elbo-vs-mcmc)** | **[Live Web App](https://oscar-vi-elbo-vs-mcmc.streamlit.app/)** — From-scratch Mean-Field CAVI (ELBO optimization) benchmarked against Gibbs Sampling (MCMC) on a Bayesian GMM, analyzing speedup and posterior variance ratio in Streamlit.
 <img width="922" height="388" alt="image" src="https://github.com/user-attachments/assets/919becc9-4e0d-469c-a5ff-6aa30a7b9d44" />
 
+55. **[Offline RL: Conservative Q-Learning (CQL) Lab](https://github.com/oscarmm532-hub/offline-rl-conservative-q-learning)** | **[Live Web App](https://oscar-offline-rl-cql.streamlit.app/)** — From-scratch Conservative Q-Learning (CQL) vs. standard Offline Q-Learning on a stochastic MDP, analyzing OOD value overestimation and policy return in Streamlit.
+<img width="918" height="407" alt="image" src="https://github.com/user-attachments/assets/50d36e3a-95c4-4b8f-b022-528bf82f37ed" />
+
+
