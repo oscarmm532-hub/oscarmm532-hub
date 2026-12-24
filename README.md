@@ -191,3 +191,7 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 
 59. **[Spectral Clustering: Normalized Graph Laplacian vs. K-Means](https://github.com/oscarmm532-hub/spectral-clustering-normalized-cuts)** | **[Live Web App](https://oscar-spectral-clustering-cuts.streamlit.app/)** — From-scratch Ng-Jordan-Weiss Spectral Clustering (RBF/k-NN affinity, symmetric normalized Laplacian, eigengap heuristic, and K-Means++) benchmarked against Euclidean K-Means++ on non-convex manifolds in Streamlit.
 <img width="932" height="386" alt="image" src="https://github.com/user-attachments/assets/19e08ee5-f600-401c-a6fe-0d12204eb1d5" />
+
+60. **[Hidden Markov Model: Baum-Welch (EM) & Viterbi Decoding](https://github.com/oscarmm532-hub/hmm-baum-welch-viterbi)** | **[Live Web App](https://oscar-hmm-baum-welch-viterbi.streamlit.app/)** — From-scratch discrete HMM with scaled Forward-Backward, Baum-Welch (EM) parameter learning, and log-domain Viterbi state decoding in Streamlit.
+<img width="925" height="347" alt="image" src="https://github.com/user-attachments/assets/7eaecccd-ebc7-4129-8ccb-599891fa8a6a" />
+
