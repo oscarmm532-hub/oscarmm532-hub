@@ -170,3 +170,7 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 
 52. **[Column Generation Cutting Stock Optimizer](https://github.com/oscarmm532-hub/column-generation-cutting-stock-or)** | **[Live Web App](https://oscar-cutting-stock-cg.streamlit.app/)** — From-scratch Column Generation solver (HiGHS LP/MILP + Knapsack pricing) minimizing industrial trim loss vs. First-Fit Decreasing in Streamlit.
 <img width="930" height="391" alt="image" src="https://github.com/user-attachments/assets/ccd58119-2386-4bd8-9c0e-32dcab86f9e8" />
+
+53. **[LoRA & QLoRA Low-Rank Adaptation (SVD) Simulator](https://github.com/oscarmm532-hub/lora-qlora-low-rank-svd-simulator)** | **[Live Web App](https://oscar-lora-svd-simulator.streamlit.app/)** — From-scratch NumPy LoRA simulator analyzing SVD singular-value spectra, rank sweeps, and FP16/QLoRA 4-bit memory scaling vs. Full Fine-Tuning in Streamlit.
+<img width="923" height="405" alt="image" src="https://github.com/user-attachments/assets/612ed60a-8438-4fc9-a13b-c84a27d56074" />
+
