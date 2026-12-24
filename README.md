@@ -168,3 +168,5 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 51. **[Particle Filter (SMC) 2D Localization & SLAM Lab](https://github.com/oscarmm532-hub/kalman-particle-filter-slam-lab)** | **[Live Web App](https://oscar-slam-particle-filter.streamlit.app/)** — From-scratch Particle Filter for 2D robot localization with noisy range-bearing landmarks, comparing systematic vs. multinomial resampling, ESS, and trajectory RMSE in Streamlit.
 <img width="938" height="417" alt="image" src="https://github.com/user-attachments/assets/a194b858-1a2a-416a-b8d4-cc1713f52e88" />
 
+52. **[Column Generation Cutting Stock Optimizer](https://github.com/oscarmm532-hub/column-generation-cutting-stock-or)** | **[Live Web App](https://oscar-cutting-stock-cg.streamlit.app/)** — From-scratch Column Generation solver (HiGHS LP/MILP + Knapsack pricing) minimizing industrial trim loss vs. First-Fit Decreasing in Streamlit.
+<img width="930" height="391" alt="image" src="https://github.com/user-attachments/assets/ccd58119-2386-4bd8-9c0e-32dcab86f9e8" />
