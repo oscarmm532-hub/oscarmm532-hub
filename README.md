@@ -180,4 +180,7 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 55. **[Offline RL: Conservative Q-Learning (CQL) Lab](https://github.com/oscarmm532-hub/offline-rl-conservative-q-learning)** | **[Live Web App](https://oscar-offline-rl-cql.streamlit.app/)** — From-scratch Conservative Q-Learning (CQL) vs. standard Offline Q-Learning on a stochastic MDP, analyzing OOD value overestimation and policy return in Streamlit.
 <img width="918" height="407" alt="image" src="https://github.com/user-attachments/assets/50d36e3a-95c4-4b8f-b022-528bf82f37ed" />
 
+56. **[Sparse Gaussian Process: Inducing Points (DTC & FITC)](https://github.com/oscarmm532-hub/sparse-gaussian-process-inducing-pts)** | **[Live Web App](https://oscar-sparse-gp-inducing.streamlit.app/)** — From-scratch Sparse GP (DTC/FITC) with inducing points benchmarking O(NM²) speedup, RMSE, NLPD, and ±2σ uncertainty bands vs. Exact GP in Streamlit.
+<img width="919" height="391" alt="image" src="https://github.com/user-attachments/assets/d7a52033-518e-4059-8db4-c3b201b80ff7" />
+
 
