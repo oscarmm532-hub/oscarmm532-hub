@@ -174,3 +174,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 53. **[LoRA & QLoRA Low-Rank Adaptation (SVD) Simulator](https://github.com/oscarmm532-hub/lora-qlora-low-rank-svd-simulator)** | **[Live Web App](https://oscar-lora-svd-simulator.streamlit.app/)** — From-scratch NumPy LoRA simulator analyzing SVD singular-value spectra, rank sweeps, and FP16/QLoRA 4-bit memory scaling vs. Full Fine-Tuning in Streamlit.
 <img width="923" height="405" alt="image" src="https://github.com/user-attachments/assets/612ed60a-8438-4fc9-a13b-c84a27d56074" />
 
+54. **[Variational Inference (CAVI / ELBO) vs. Gibbs MCMC](https://github.com/oscarmm532-hub/variational-inference-elbo-vs-mcmc)** | **[Live Web App](https://oscar-vi-elbo-vs-mcmc.streamlit.app/)** — From-scratch Mean-Field CAVI (ELBO optimization) benchmarked against Gibbs Sampling (MCMC) on a Bayesian GMM, analyzing speedup and posterior variance ratio in Streamlit.
+<img width="922" height="388" alt="image" src="https://github.com/user-attachments/assets/919becc9-4e0d-469c-a5ff-6aa30a7b9d44" />
+
