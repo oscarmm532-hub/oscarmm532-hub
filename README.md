@@ -186,3 +186,5 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 57. **[Distributed LASSO via Consensus ADMM](https://github.com/oscarmm532-hub/admm-distributed-lasso-consensus)** | **[Live Web App](https://oscar-admm-distributed-laso.streamlit.app/)** — From-scratch Consensus ADMM solver for distributed LASSO regression across K worker shards, tracking primal/dual residuals and sparsity recovery vs. ISTA/FISTA in Streamlit.
 <img width="930" height="363" alt="image" src="https://github.com/user-attachments/assets/31326f97-8eac-4140-aa8f-3d99f969323a" />
 
+58. **[Optimal Transport: Sinkhorn-Knopp & Wasserstein Lab](https://github.com/oscarmm532-hub/optimal-transport-sinkhorn-wasserstein)** | **[Live Web App](https://oscar-sinkhorn-optimal-transport.streamlit.app/)** — From-scratch log-stabilized Sinkhorn-Knopp solver for 2D entropic optimal transport, visualizing coupling matrices, Wasserstein distances, and barycentric interpolation in Streamlit.
+<img width="935" height="398" alt="image" src="https://github.com/user-attachments/assets/6880131a-35c4-4abe-95d0-8b7409d6642d" />
