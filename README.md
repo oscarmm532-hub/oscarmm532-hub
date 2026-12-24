@@ -188,3 +188,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 
 58. **[Optimal Transport: Sinkhorn-Knopp & Wasserstein Lab](https://github.com/oscarmm532-hub/optimal-transport-sinkhorn-wasserstein)** | **[Live Web App](https://oscar-sinkhorn-optimal-transport.streamlit.app/)** — From-scratch log-stabilized Sinkhorn-Knopp solver for 2D entropic optimal transport, visualizing coupling matrices, Wasserstein distances, and barycentric interpolation in Streamlit.
 <img width="935" height="398" alt="image" src="https://github.com/user-attachments/assets/6880131a-35c4-4abe-95d0-8b7409d6642d" />
+
+59. **[Spectral Clustering: Normalized Graph Laplacian vs. K-Means](https://github.com/oscarmm532-hub/spectral-clustering-normalized-cuts)** | **[Live Web App](https://oscar-spectral-clustering-cuts.streamlit.app/)** — From-scratch Ng-Jordan-Weiss Spectral Clustering (RBF/k-NN affinity, symmetric normalized Laplacian, eigengap heuristic, and K-Means++) benchmarked against Euclidean K-Means++ on non-convex manifolds in Streamlit.
+<img width="932" height="386" alt="image" src="https://github.com/user-attachments/assets/19e08ee5-f600-401c-a6fe-0d12204eb1d5" />
