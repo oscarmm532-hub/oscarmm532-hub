@@ -165,3 +165,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 50. **[NOTEARS Differentiable Causal Discovery Lab](https://github.com/oscarmm532-hub/causal-discovery-notears-dag-lab)** | **[Live Web App](https://oscar-notears-dag-lab.streamlit.app/)** — From-scratch NOTEARS causal DAG discovery using matrix-exponential acyclicity constraints, Augmented Lagrangian (L-BFGS-B), and SHD/F1 evaluation in Streamlit.
 <img width="932" height="408" alt="image" src="https://github.com/user-attachments/assets/7eff9055-bc24-4fbf-aca8-655713269414" />
 
+51. **[Particle Filter (SMC) 2D Localization & SLAM Lab](https://github.com/oscarmm532-hub/kalman-particle-filter-slam-lab)** | **[Live Web App](https://oscar-slam-particle-filter.streamlit.app/)** — From-scratch Particle Filter for 2D robot localization with noisy range-bearing landmarks, comparing systematic vs. multinomial resampling, ESS, and trajectory RMSE in Streamlit.
+<img width="938" height="417" alt="image" src="https://github.com/user-attachments/assets/a194b858-1a2a-416a-b8d4-cc1713f52e88" />
+
