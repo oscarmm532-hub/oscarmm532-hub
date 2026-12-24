@@ -183,4 +183,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 56. **[Sparse Gaussian Process: Inducing Points (DTC & FITC)](https://github.com/oscarmm532-hub/sparse-gaussian-process-inducing-pts)** | **[Live Web App](https://oscar-sparse-gp-inducing.streamlit.app/)** — From-scratch Sparse GP (DTC/FITC) with inducing points benchmarking O(NM²) speedup, RMSE, NLPD, and ±2σ uncertainty bands vs. Exact GP in Streamlit.
 <img width="919" height="391" alt="image" src="https://github.com/user-attachments/assets/d7a52033-518e-4059-8db4-c3b201b80ff7" />
 
+57. **[Distributed LASSO via Consensus ADMM](https://github.com/oscarmm532-hub/admm-distributed-lasso-consensus)** | **[Live Web App](https://oscar-admm-distributed-laso.streamlit.app/)** — From-scratch Consensus ADMM solver for distributed LASSO regression across K worker shards, tracking primal/dual residuals and sparsity recovery vs. ISTA/FISTA in Streamlit.
+<img width="930" height="363" alt="image" src="https://github.com/user-attachments/assets/31326f97-8eac-4140-aa8f-3d99f969323a" />
 
