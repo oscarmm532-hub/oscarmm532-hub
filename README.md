@@ -195,3 +195,5 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 60. **[Hidden Markov Model: Baum-Welch (EM) & Viterbi Decoding](https://github.com/oscarmm532-hub/hmm-baum-welch-viterbi)** | **[Live Web App](https://oscar-hmm-baum-welch-viterbi.streamlit.app/)** — From-scratch discrete HMM with scaled Forward-Backward, Baum-Welch (EM) parameter learning, and log-domain Viterbi state decoding in Streamlit.
 <img width="925" height="347" alt="image" src="https://github.com/user-attachments/assets/7eaecccd-ebc7-4129-8ccb-599891fa8a6a" />
 
+61. **[Nonlinear State Estimation: EKF vs. UKF (Polar Radar Tracking)](https://github.com/oscarmm532-hub/ekf-ukf-nonlinear-filtering)** | **[Live Web App](https://oscar-ekf-ukf-radar.streamlit.app/)** — From-scratch Extended Kalman Filter (EKF) and Unscented Kalman Filter (UKF) for 2D polar radar tracking, comparing RMSE and 2σ covariance ellipses in Streamlit.
+<img width="928" height="401" alt="image" src="https://github.com/user-attachments/assets/fd5e8d4e-47bc-4a73-ac40-4eb45721e8d5" />
