@@ -197,3 +197,5 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 
 61. **[Nonlinear State Estimation: EKF vs. UKF (Polar Radar Tracking)](https://github.com/oscarmm532-hub/ekf-ukf-nonlinear-filtering)** | **[Live Web App](https://oscar-ekf-ukf-radar.streamlit.app/)** — From-scratch Extended Kalman Filter (EKF) and Unscented Kalman Filter (UKF) for 2D polar radar tracking, comparing RMSE and 2σ covariance ellipses in Streamlit.
 <img width="928" height="401" alt="image" src="https://github.com/user-attachments/assets/fd5e8d4e-47bc-4a73-ac40-4eb45721e8d5" />
+
+62. **[Bayesian Optimization: Gaussian Process & Acquisition Functions](https://github.com/oscarmm532-hub/bayesian-optimization-gp-ei)** | **[Live Web App](https://oscar-bayesian-optimization-gp.streamlit.app/)** — From-scratch Bayesian Optimization with Gaussian Process surrogates (RBF/Matérn 5/2) and EI/UCB/PI acquisition functions benchmarked against Random Search in Streamlit.
