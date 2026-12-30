@@ -207,3 +207,5 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 64. **[Bayesian MCMC: Hamiltonian Monte Carlo (HMC) vs. Metropolis-Hastings](https://github.com/oscarmm532-hub/hmc-vs-metropolis-hastings)** | **[Live Web App](https://oscar-hmc-vs-rwmh.streamlit.app/)** — From-scratch HMC (symplectic Leapfrog integrator) vs. Random-Walk Metropolis-Hastings MCMC sampler comparing acceptance rate, autocorrelation, and ESS in Streamlit.
 <img width="943" height="400" alt="image" src="https://github.com/user-attachments/assets/8c5b0ae3-2fb8-4d85-a190-5da9f1cab591" />
 
+65. **[Variational Inference (VB-GMM & ELBO) vs. Classic EM](https://github.com/oscarmm532-hub/variational-inference-elbo-gmm)** | **[Live Web App](https://oscar-vb-gmm-elbo.streamlit.app/)** — From-scratch Mean-Field Variational Inference (CAVI) for Bayesian GMMs optimizing the ELBO with automatic component pruning vs. classic EM in Streamlit.
+<img width="925" height="398" alt="image" src="https://github.com/user-attachments/assets/115f7c15-6198-4de6-b3b5-8ec416ecde26" />
