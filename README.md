@@ -203,3 +203,7 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 
 63. **[Particle Filter (SMC): 2D Range-Only Robot Localization](https://github.com/oscarmm532-hub/particle-filter-smc-localization)** | **[Live Web App](https://oscar-particle-filter-smc.streamlit.app/)** — From-scratch Sequential Monte Carlo Particle Filter for 2D range-only robot localization with adaptive systematic resampling, Neff monitoring, and kidnapped robot recovery in Streamlit.
 <img width="927" height="392" alt="image" src="https://github.com/user-attachments/assets/8d8b2dde-a02f-491a-8053-e121d698ed49" />
+
+64. **[Bayesian MCMC: Hamiltonian Monte Carlo (HMC) vs. Metropolis-Hastings](https://github.com/oscarmm532-hub/hmc-vs-metropolis-hastings)** | **[Live Web App](https://oscar-hmc-vs-rwmh.streamlit.app/)** — From-scratch HMC (symplectic Leapfrog integrator) vs. Random-Walk Metropolis-Hastings MCMC sampler comparing acceptance rate, autocorrelation, and ESS in Streamlit.
+<img width="943" height="400" alt="image" src="https://github.com/user-attachments/assets/8c5b0ae3-2fb8-4d85-a190-5da9f1cab591" />
+
