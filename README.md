@@ -199,3 +199,4 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 <img width="928" height="401" alt="image" src="https://github.com/user-attachments/assets/fd5e8d4e-47bc-4a73-ac40-4eb45721e8d5" />
 
 62. **[Bayesian Optimization: Gaussian Process & Acquisition Functions](https://github.com/oscarmm532-hub/bayesian-optimization-gp-ei)** | **[Live Web App](https://oscar-bayesian-optimization-gp.streamlit.app/)** — From-scratch Bayesian Optimization with Gaussian Process surrogates (RBF/Matérn 5/2) and EI/UCB/PI acquisition functions benchmarked against Random Search in Streamlit.
+<img width="941" height="413" alt="image" src="https://github.com/user-attachments/assets/4f8725f9-ca73-49a2-9ab4-16fd23302f9b" />
