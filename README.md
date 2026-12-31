@@ -219,3 +219,5 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 68. **[FastICA: Blind Source Separation (Cocktail Party Lab)](https://github.com/oscarmm532-hub/fastica-blind-source-separation)** | **[Live Web App](https://oscar-fastica-bss.streamlit.app/)** — From-scratch FastICA for Blind Source Separation with whitening, negentropy contrast functions (`logcosh`, `exp`, `cube`), and symmetric/deflation orthogonalization in Streamlit.
 <img width="929" height="399" alt="image" src="https://github.com/user-attachments/assets/b0fc1640-1ed1-4f75-9e3a-a6c6a05fa5e9" />
 
+69. **[Manifold Learning: From-Scratch t-SNE vs. PCA](https://github.com/oscarmm532-hub/tsne-manifold-embedding-lab)** | **[Live Web App](https://oscar-tsne-manifold.streamlit.app/)** — From-scratch t-SNE with binary-search perplexity tuning, Student-t affinities, early exaggeration, and KL-divergence tracking vs. PCA in Streamlit.
+<img width="928" height="385" alt="image" src="https://github.com/user-attachments/assets/99be5ab2-5b6e-4651-b268-47424e6ff918" />
