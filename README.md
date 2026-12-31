@@ -215,3 +215,7 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 
 67. **[Support Vector Machine: SMO Solver & Kernel Trick Lab](https://github.com/oscarmm532-hub/svm-smo-kernel-lab)** | **[Live Web App](https://oscar-svm-smo-kernel.streamlit.app/)** — From-scratch SVM trained with Sequential Minimal Optimization (SMO) and Linear/RBF/Polynomial kernels visualizing margins, support vectors, and dual multipliers in Streamlit.
 <img width="935" height="400" alt="image" src="https://github.com/user-attachments/assets/5a6c897c-0ea0-4e6b-b589-f6381dcf0bd1" />
+
+68. **[FastICA: Blind Source Separation (Cocktail Party Lab)](https://github.com/oscarmm532-hub/fastica-blind-source-separation)** | **[Live Web App](https://oscar-fastica-bss.streamlit.app/)** — From-scratch FastICA for Blind Source Separation with whitening, negentropy contrast functions (`logcosh`, `exp`, `cube`), and symmetric/deflation orthogonalization in Streamlit.
+<img width="929" height="399" alt="image" src="https://github.com/user-attachments/assets/b0fc1640-1ed1-4f75-9e3a-a6c6a05fa5e9" />
+
