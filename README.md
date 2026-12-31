@@ -221,3 +221,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 
 69. **[Manifold Learning: From-Scratch t-SNE vs. PCA](https://github.com/oscarmm532-hub/tsne-manifold-embedding-lab)** | **[Live Web App](https://oscar-tsne-manifold.streamlit.app/)** — From-scratch t-SNE with binary-search perplexity tuning, Student-t affinities, early exaggeration, and KL-divergence tracking vs. PCA in Streamlit.
 <img width="928" height="385" alt="image" src="https://github.com/user-attachments/assets/99be5ab2-5b6e-4651-b268-47424e6ff918" />
+
+70. **[Non-negative Matrix Factorization (NMF) vs. Truncated SVD](https://github.com/oscarmm532-hub/nmf-matrix-factorization-lab)** | **[Live Web App](https://oscar-nmf-factorization.streamlit.app/)** — From-scratch NMF with Lee & Seung multiplicative updates (Frobenius vs. KL-Divergence) benchmarked against Truncated SVD in Streamlit.
+<img width="927" height="367" alt="image" src="https://github.com/user-attachments/assets/d45a23aa-2b13-4ef5-b671-59aac9a6523e" />
