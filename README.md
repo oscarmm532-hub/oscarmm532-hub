@@ -209,3 +209,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 
 65. **[Variational Inference (VB-GMM & ELBO) vs. Classic EM](https://github.com/oscarmm532-hub/variational-inference-elbo-gmm)** | **[Live Web App](https://oscar-vb-gmm-elbo.streamlit.app/)** — From-scratch Mean-Field Variational Inference (CAVI) for Bayesian GMMs optimizing the ELBO with automatic component pruning vs. classic EM in Streamlit.
 <img width="925" height="398" alt="image" src="https://github.com/user-attachments/assets/115f7c15-6198-4de6-b3b5-8ec416ecde26" />
+
+66. **[Numerical Optimization: L-BFGS vs. Adam, Nesterov & GD](https://github.com/oscarmm532-hub/lbfgs-vs-adam-optimization-lab)** | **[Live Web App](https://oscar-lbfgs-vs-adam.streamlit.app/)** — From-scratch L-BFGS (two-loop recursion + Armijo line search) benchmarked against Adam, Nesterov Momentum, and Gradient Descent on non-convex 2D landscapes in Streamlit.
+<img width="944" height="390" alt="image" src="https://github.com/user-attachments/assets/faaf6e28-871b-46c9-9d25-695cf0191e75" />
