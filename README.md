@@ -212,3 +212,6 @@ I build end-to-end data pipelines and predictive models, taking raw data from ex
 
 66. **[Numerical Optimization: L-BFGS vs. Adam, Nesterov & GD](https://github.com/oscarmm532-hub/lbfgs-vs-adam-optimization-lab)** | **[Live Web App](https://oscar-lbfgs-vs-adam.streamlit.app/)** — From-scratch L-BFGS (two-loop recursion + Armijo line search) benchmarked against Adam, Nesterov Momentum, and Gradient Descent on non-convex 2D landscapes in Streamlit.
 <img width="944" height="390" alt="image" src="https://github.com/user-attachments/assets/faaf6e28-871b-46c9-9d25-695cf0191e75" />
+
+67. **[Support Vector Machine: SMO Solver & Kernel Trick Lab](https://github.com/oscarmm532-hub/svm-smo-kernel-lab)** | **[Live Web App](https://oscar-svm-smo-kernel.streamlit.app/)** — From-scratch SVM trained with Sequential Minimal Optimization (SMO) and Linear/RBF/Polynomial kernels visualizing margins, support vectors, and dual multipliers in Streamlit.
+<img width="935" height="400" alt="image" src="https://github.com/user-attachments/assets/5a6c897c-0ea0-4e6b-b589-f6381dcf0bd1" />
